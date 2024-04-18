@@ -10,7 +10,7 @@ import work_img from "@/public/images/work.png";
 
 export default function Programs() {
   return (
-    <div className="w-full flex justify-between items-center">
+    <div className="w-full md:flex-row md:justify-between flex flex-col-reverse items-center">
       <div className="h-[500px] min-w-[400px] w-[400px]">
         <Image
           src={work_img}
