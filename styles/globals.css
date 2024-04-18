@@ -4,3 +4,15 @@
 
 :root {
 }
+
+
+
+/* footer section backgound image */
+.footerBg {
+  background-image: url("../public/images/footerbg.png");
+  background-size: cover;
+  position: relative;
+  background-repeat: no-repeat;
+  background-position: center;
+  /* height: 200px; */
+}

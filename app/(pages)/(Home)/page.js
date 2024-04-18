@@ -12,6 +12,12 @@ const Hero = dynamic(() => import("@/modules/Home/Hero"), {
   }),
   Services = dynamic(() => import("@/modules/Home/Services"), {
     loading: () => <div></div>,
+  }),
+  Testimonials = dynamic(() => import("@/modules/Home/Testimonials"), {
+    loading: () => <div></div>,
+  }),
+  News = dynamic(() => import("@/modules/Home/News"), {
+    loading: () => <div></div>,
   });
 
 export default function Home() {
@@ -21,6 +27,8 @@ export default function Home() {
       <Partners />
       <AboutUs />
       <Services />
+      <Testimonials />
+      <News />
     </main>
   );
 }

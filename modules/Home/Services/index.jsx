@@ -1,7 +1,7 @@
 // components
 import Header from "./components/Header";
 import Description from "./components/Description";
-import ServicesContainer from "./components/Services";
+import ServicesContainer from "./components/ServicesContainer";
 
 export default function Services() {
   return (
