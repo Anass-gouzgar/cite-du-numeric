@@ -5,14 +5,21 @@
 :root {
 }
 
-
-
-/* footer section backgound image */
+/* footer section bg img */
 .footerBg {
   background-image: url("../public/images/footerbg.png");
   background-size: cover;
   position: relative;
   background-repeat: no-repeat;
   background-position: center;
-  /* height: 200px; */
+}
+
+/* aboutUs banner section bg img */
+.AboutUsBg {
+  background-image: url("../public/images/about-us-header.webp");
+  background-size: cover;
+  position: relative;
+  background-repeat: no-repeat;
+  background-position: center;
+  border-radius: 2% 2% 2% 35%;
 }
