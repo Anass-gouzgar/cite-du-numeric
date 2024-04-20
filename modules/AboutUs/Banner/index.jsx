@@ -5,8 +5,8 @@ import React from "react";
 
 const Banner = () => {
   return (
-    <div className="AboutUsBg w-full max-w-[1400px] h-screen min-h-[700px] max-h-[750px] flex mx-auto sm:px-5 px-2 ">
-      <div className="ml-20 mt-64 flex flex-col gap-y-6 w-[60%]">
+    <div className="AboutUsBg w-full max-w-[1400px] min-h-[500px] flex mx-auto sm:px-5 px-2 ">
+      <div className="ml-32 mt-44 flex flex-col gap-y-6 w-[60%]">
         <Header header="Qui sommes-nous ?" />
         <Description
           description={[

@@ -23,3 +23,12 @@
   background-position: center;
   border-radius: 2% 2% 2% 35%;
 }
+/* ContactUsBg banner section bg img */
+.ContactUsBg {
+  background-image: url("../public/images/contact.webp");
+  background-size: cover;
+  position: relative;
+  background-repeat: no-repeat;
+  background-position: center;
+  border-radius: 2% 2% 2% 35%;
+}
