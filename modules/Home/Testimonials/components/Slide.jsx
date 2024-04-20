@@ -12,8 +12,22 @@ import rightArrow from "@/public/images/right-arrow.png";
 // Swiper
 import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
+import { Navigation, Pagination } from "swiper/modules";
+// import Swiper and modules styles
+import "swiper/css";
+import "swiper/css/navigation";
+import "swiper/css/pagination";
 
 const cardsData = [
+  {
+    name: "Adrien Rossignol ",
+    description:
+      "My team and I are strong believers that personalized videos are a powerful way to build trusted relationships with our customers, and Potion is helping us do exactly that.",
+    profile: profile,
+    role: "Sales & Marketing Director",
+    company: "OVH",
+    companyLogo: companyLogo,
+  },
   {
     name: "Adrien Rossignol ",
     description:
@@ -82,15 +96,17 @@ const cardsData = [
 const Index = () => {
   const [swiper, setSwiper] = useState(null);
   return (
-    <div className="flex flex-col mx-auto ">
-      <div className="w-full max-w-[1300px] z-10 minl-h-[700px]  ">
+    <div className="flex flex-col ">
+      {/* <div className="w-fully max-w-[13c00px] z-10 minl-h-[700px]  "> */}
         {/* swiper */}
         <div className="w-full flex items-center gap-2 ">
           <Swiper
-            spaceBetween={20}
+            spaceBetween={60}
             loop={true}
-            className="h-[330px] mgin-w-[2000px] rounded-lg pr-44f"
-            onSwiper={(swiper) => setSwiper(swiper)}
+            className="h-[300px] rounded-lg "
+            onSwiper={(swiper) => {
+              setSwiper(swiper)
+               console.log(swiper)}}
             breakpoints={{
               640: {
                 slidesPerView: 1,
@@ -107,7 +123,7 @@ const Index = () => {
             {cardsData.map((card, index) => (
               <SwiperSlide
                 key={index}
-                className="sm:min-w-[500px] max-w-[200px]"
+                className="sm:min-w-[460px] max-w-[200px]"
               >
                 <Card
                   name={card.name}
@@ -122,7 +138,7 @@ const Index = () => {
           </Swiper>
         </div>
         {/* nav buttons */}
-        <div className="flex h-16 justify-center gap-20">
+        <div className="flex h-16 justify-center gap-20 ">
           <button
             onClick={() => swiper.slidePrev()}
             type="button"
@@ -138,7 +154,7 @@ const Index = () => {
             <Image src={rightArrow} className={`w-12`} alt="right arrow" />
           </button>
         </div>
-      </div>
+      {/* </div> */}
     </div>
   );
 };
