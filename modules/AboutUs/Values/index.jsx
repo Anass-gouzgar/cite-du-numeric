@@ -46,7 +46,7 @@ const Values = () => {
         <Description description="Nos valeurs - Intégrité, Innovation, Collaboration, Excellence, Engagement - sont le cœur de notre action." />
       </div>
       <div className="grid grid-cols-4 gap-8 py-10 ">
-        {cardData.map((data, index) => (
+        {cardData?.map((data, index) => (
           <Card
             img={data.img}
             title={data.title}

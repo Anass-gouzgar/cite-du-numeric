@@ -3,7 +3,12 @@
 @tailwind utilities;
 
 :root {
+    --Midnight-Slate: #13181E;
+    --Calm-Azure: #74C3FE;
+    --Twilight-Azure: #676FFE;
+    --Skyline-Azure: #6E9CFE;
 }
+
 
 /* footer section bg img */
 .footerBg {
@@ -14,21 +19,30 @@
   background-position: center;
 }
 
+
 /* aboutUs banner section bg img */
+
 .AboutUsBg {
   background-image: url("../public/images/about-us-header.webp");
   background-size: cover;
   position: relative;
   background-repeat: no-repeat;
   background-position: center;
-  border-radius: 2% 2% 2% 35%;
+  /* border-radius: 20px 20px 20px 0%; */
 }
+
+
+
 /* ContactUsBg banner section bg img */
+
 .ContactUsBg {
   background-image: url("../public/images/contact.webp");
   background-size: cover;
   position: relative;
   background-repeat: no-repeat;
   background-position: center;
-  border-radius: 2% 2% 2% 35%;
+  
+  /* border-radius: 2% 2% 2% 35%; */
 }
+
+

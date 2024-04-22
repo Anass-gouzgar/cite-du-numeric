@@ -1,4 +1,3 @@
-import React from 'react'
 import { MdWifiCalling3 } from "react-icons/md";
 import { MdEmail } from "react-icons/md";
 import { TiLocation } from "react-icons/ti";
@@ -12,11 +11,11 @@ const Aside = () => {
       {/* contact info */}
       <div className="flex flex-col gap-8 mt-7">
         <div className="flex gap-5">
-          <MdWifiCalling3 className="size-4" />
+          <MdWifiCalling3 className="size-5" />
           <p className="text-xs">+1012 3456 789</p>
         </div>
         <div className="flex gap-5">
-          <MdEmail className="size-4" />
+          <MdEmail className="size-5" />
 
           <p className="text-xs">demo@gmail.com</p>
         </div>

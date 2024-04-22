@@ -20,6 +20,12 @@ module.exports = {
       borderRadius: {
         "4xl": "2rem",
       },
+      fontWeight: {
+        300: 300,
+        600: 600,
+        700: 700,
+        800: 800,
+      }
     },
   },
   plugins: [],

@@ -12,26 +12,13 @@ import rightArrow from "@/public/images/right-arrow.png";
 // Swiper
 import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
+import { Navigation, Pagination } from "swiper/modules";
+// import Swiper and modules styles
+import "swiper/css";
+import "swiper/css/navigation";
+import "swiper/css/pagination";
 
 const cardsData = [
-  {
-    name: "Adrien Rossignol ",
-    description:
-      "My team and I are strong believers that personalized videos are a powerful way to build trusted relationships with our customers, and Potion is helping us do exactly that.",
-    profile: profile,
-    role: "Sales & Marketing Director",
-    company: "OVH",
-    companyLogo: companyLogo,
-  },
-  {
-    name: "Adrien Rossignol ",
-    description:
-      "My team and I are strong believers that personalized videos are a powerful way to build trusted relationships with our customers, and Potion is helping us do exactly that.",
-    profile: profile,
-    role: "Sales & Marketing Director",
-    company: "OVH",
-    companyLogo: companyLogo,
-  },
   {
     name: "Adrien Rossignol ",
     description:
@@ -109,17 +96,17 @@ const cardsData = [
 const Index = () => {
   const [swiper, setSwiper] = useState(null);
   return (
-    <div className="flex flex-col ">
-      {/* <div className="w-fully max-w-[13c00px] z-10 minl-h-[700px]  "> */}
+    <div className="flex flex-col gap-14 ">
         {/* swiper */}
-        <div className="w-full flex items-center gap-2 ">
+        <div className="w-full flex items-center gap-2g bg-red-5r0  ">
           <Swiper
-            spaceBetween={60}
+            spaceBetween={20}
             loop={true}
-            className="h-[300px] rounded-lg "
+            slidesPerView={4}
+            className="rounded-lgb h-[250px]h  "
             onSwiper={(swiper) => {
               setSwiper(swiper)
-               console.log(swiper)}}
+               }}
             breakpoints={{
               640: {
                 slidesPerView: 1,
@@ -133,10 +120,10 @@ const Index = () => {
               },
             }}
           >
-            {cardsData.map((card, index) => (
+            {cardsData?.map((card, index) => (
               <SwiperSlide
                 key={index}
-                className="sm:min-w-[460px] max-w-[200px]"
+                className="sm:min-w-[400px] max-w-[200px]  bg-blue-30r0"
               >
                 <Card
                   name={card.name}
@@ -167,7 +154,6 @@ const Index = () => {
             <Image src={rightArrow} className={`w-12`} alt="right arrow" />
           </button>
         </div>
-      {/* </div> */}
     </div>
   );
 };

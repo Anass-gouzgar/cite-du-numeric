@@ -5,7 +5,7 @@ import Form from "./Form";
 
 const Container = () => {
   return (
-    <div className="flex flex-col md:flex md:flex-row justify-center items-center h-[380px] rounded-md  ">
+    <div className="flex flex-col md:flex md:flex-row justify-center items-center h-[400px] rounded-md  ">
       <Form />
       <Aside />
     </div>

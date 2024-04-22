@@ -1,11 +1,12 @@
 import React from 'react'
+import  Link from 'next/link';
 
 const Copyrights = () => {
   return (
     <div>
-      <p className="flex items-center justify-center  bg-white text-black h-10">
+      <Link href="" className="flex items-center justify-center  bg-white text-black h-10 hover:underline">
         Mentions légales
-      </p>
+      </Link>
     </div>
   );
 }

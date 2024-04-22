@@ -41,7 +41,7 @@ export default function Team() {
         <Description description="Notre équipe est notre plus grande force, composée de mentors, conseillers, et créatifs passionnés." />
       </div>
       <div className="grid grid-cols-4 gap-8 py-10 ">
-        {cardData.map((card, index) => (
+        {cardData?.map((card, index) => (
           <Card img={card.img} key={index} />
         ))}
       </div>

@@ -65,7 +65,7 @@ const Sec_row = () => {
       </div>
 
       <div className="flex flex-col justify-centerg items-start mb-2 ">
-        <p className="text-white font-bold mt-3">Contact</p>
+        <p className="text-white font-thin mt-3">Contact</p>
       </div>
     </div>
   );
