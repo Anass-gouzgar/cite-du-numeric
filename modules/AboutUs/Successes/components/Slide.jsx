@@ -12,15 +12,30 @@ import rightArrow from "@/public/images/right-arrow.png";
 // Swiper
 import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
-import { Navigation, Pagination } from "swiper/modules";
 // import Swiper and modules styles
 import "swiper/css";
-import "swiper/css/navigation";
-import "swiper/css/pagination";
 
 const cardsData = [
   {
-    name: "Adrien Rossignol ",
+    name: "Adrien Rossignol",
+    description:
+      "My team and I are strong believers that personalized videos are a powerful way to build trusted relationships with our customers, and Potion is helping us do exactly that.",
+    profile: profile,
+    role: "Sales & Marketing Director",
+    company: "OVH",
+    companyLogo: companyLogo,
+  },
+  {
+    name: "Adrien Rossignol",
+    description:
+      "My team and I are strong believers that personalized videos are a powerful way to build trusted relationships with our customers, and Potion is helping us do exactly that.",
+    profile: profile,
+    role: "Sales & Marketing Director",
+    company: "OVH",
+    companyLogo: companyLogo,
+  },
+  {
+    name: "Adrien Rossignol",
     description:
       "My team and I are strong believers that personalized videos are a powerful way to build trusted relationships with our customers, and Potion is helping us do exactly that.",
     profile: profile,
@@ -38,7 +53,7 @@ const cardsData = [
     companyLogo: companyLogo,
   },
   {
-    name: "Adrien Rossignol ",
+    name: "Adrien Rossignol",
     description:
       "My team and I are strong believers that personalized videos are a powerful way to build trusted relationships with our customers, and Potion is helping us do exactly that.",
     profile: profile,
@@ -47,7 +62,7 @@ const cardsData = [
     companyLogo: companyLogo,
   },
   {
-    name: "Adrien Rossignol ",
+    name: "Adrien Rossignol",
     description:
       "My team and I are strong believers that personalized videos are a powerful way to build trusted relationships with our customers, and Potion is helping us do exactly that.",
     profile: profile,
@@ -56,7 +71,7 @@ const cardsData = [
     companyLogo: companyLogo,
   },
   {
-    name: "Adrien Rossignol ",
+    name: "Adrien Rossignol",
     description:
       "My team and I are strong believers that personalized videos are a powerful way to build trusted relationships with our customers, and Potion is helping us do exactly that.",
     profile: profile,
@@ -65,25 +80,7 @@ const cardsData = [
     companyLogo: companyLogo,
   },
   {
-    name: "Adrien Rossignol ",
-    description:
-      "My team and I are strong believers that personalized videos are a powerful way to build trusted relationships with our customers, and Potion is helping us do exactly that.",
-    profile: profile,
-    role: "Sales & Marketing Director",
-    company: "OVH",
-    companyLogo: companyLogo,
-  },
-  {
-    name: "Adrien Rossignol ",
-    description:
-      "My team and I are strong believers that personalized videos are a powerful way to build trusted relationships with our customers, and Potion is helping us do exactly that.",
-    profile: profile,
-    role: "Sales & Marketing Director",
-    company: "OVH",
-    companyLogo: companyLogo,
-  },
-  {
-    name: "Adrien Rossignol ",
+    name: "Adrien Rossignol",
     description:
       "My team and I are strong believers that personalized videos are a powerful way to build trusted relationships with our customers, and Potion is helping us do exactly that.",
     profile: profile,
@@ -96,14 +93,14 @@ const cardsData = [
 const Index = () => {
   const [swiper, setSwiper] = useState(null);
   return (
-    <div className="flex flex-col gap-14 ">
+    <div className="flex flex-col gap-14 bg-yellow-400f">
         {/* swiper */}
-        <div className="w-full flex items-center gap-2g bg-red-5r0  ">
+        <div className="w-full flex items-center bg-blue-600f ">
           <Swiper
-            spaceBetween={20}
+            spaceBetween={10}
             loop={true}
-            slidesPerView={4}
-            className="rounded-lgb h-[250px]h  "
+            slidesPerView={3}
+            className="mr-20f ml-10g bg-blackf"
             onSwiper={(swiper) => {
               setSwiper(swiper)
                }}
@@ -116,14 +113,14 @@ const Index = () => {
               },
 
               1024: {
-                slidesPerView: 3,
+                slidesPerView: 4,
               },
             }}
           >
             {cardsData?.map((card, index) => (
               <SwiperSlide
                 key={index}
-                className="sm:min-w-[400px] max-w-[200px]  bg-blue-30r0"
+                className="sm: mr-10 max-w-[300px]f bg-red-50f0 max-w-[200px]y "
               >
                 <Card
                   name={card.name}
