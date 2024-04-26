@@ -1,6 +1,6 @@
 const Form = () => {
   return (
-    <main className="flex justify-center py-7 px-8 sm:px-12 lg:col-span-7 lg:px-6 h-[400px] xl:col-span-6 rounded-tl-md rounded-bl-md bg-Twilight-Azure">
+    <main className="flex justify-center items-centert py-7 px-8 sm:px-12 lg:col-span-7 lg:px-6 h-full xl:col-span-6 rounded-tl-md md:rounded-bl-md bg-Twilight-Azure">
       <div className="max-w-xl lg:max-w-xl">
         <form action="#" className="grid grid-cols-6 gap-6 mb-[-10]">
           <div className="col-span-6 sm:col-span-3 ">
@@ -70,13 +70,13 @@ const Form = () => {
             />
           </div>
           {/* checkbox */}
-          <div className="col-span-6">
-            <label className="flex gap-4 bg-Twilight-Azure">
+          <div className="col-span-6 mb-5">
+            <label className="flex gap-3 bg-Twilight-Azure">
               <input
                 type="checkbox"
                 id="réglementation"
                 name="réglementation"
-                className="peer relative size-5h appearance-none w-3 h-3 border border-white checked:bg-white"
+                className="peer relative size-5 appearance-none w-8 h-3 md:w-6 md:h-3 border border-white checked:bg-white"
               />
               <svg
                 className="absolute w-3 h-3 hidden peer-checked:block pointer-events-none "
@@ -90,7 +90,7 @@ const Form = () => {
               >
                 <polyline points="20 6 9 17 4 12"></polyline>
               </svg>
-              <span className="text-xs font-extralight text-white">
+              <span className="text-sm font-light leading-5 text-white">
                 Je certifie avec pris connaissance des réglementations
                 concernant la gestion des données personnelles décrite ici.
               </span>

@@ -6,13 +6,13 @@ import service from '@/public/images/Service.png'
 
 const ServicesImage = () => {
   return (
-    <div className='max-h-[900px] max-w-[400px]'>
+    <div className='max-h-[900px] max-w-[430px]'>
       <Image
       src={service}
       width={900}
       height={900}
       alt="service Image"
-      className="w-full h-full object-fill rounded-xl rounded-bl-[180px] "
+      className="w-full h-full md:object-fill rounded-xl rounded-bl-[180px] "
       />
     </div>
   )

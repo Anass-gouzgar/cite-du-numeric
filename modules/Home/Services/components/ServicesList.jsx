@@ -28,7 +28,7 @@ export default function ServicesList() {
 
 
   return (
-    <ul className="w-[300px] flex flex-col items-start space-y-4">
+    <ul className="w-[300px] flex flex-col items-start md:space-y-4">
       {servicesList?.map((item, key) => (
         <li key={key} className="flex flex-col text-white ">
           <span className={`relative ${key !== servicesList.length - 1 ? 'mb-14' : ''}`}>

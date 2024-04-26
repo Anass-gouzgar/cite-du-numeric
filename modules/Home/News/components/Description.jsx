@@ -2,7 +2,7 @@ import React from "react";
 
 const Description = ({ description }) => {
   return (
-    <div className="text-sm text-white font-light mt-6 max-w-[700px] mx-auto">
+    <div className="text-sm text-white md:text-center font-light mt-6 md:max-w-[700px] mx-auto">
       {description}
     </div>
   );

@@ -6,8 +6,8 @@ import companyLogo from "@/public/images/company-logo.png";
 import Card from "./Card.jsx";
 
 // icons
-import leftArrow from "@/public/images/left-arrow.png";
-import rightArrow from "@/public/images/right-arrow.png";
+import leftArrow from "@/public/images/left-arrow.webp";
+import rightArrow from "@/public/images/right-arrow.webp";
 
 // Swiper
 import { Swiper, SwiperSlide } from "swiper/react";
@@ -93,64 +93,73 @@ const cardsData = [
 const Index = () => {
   const [swiper, setSwiper] = useState(null);
   return (
-    <div className="flex flex-col gap-14 bg-yellow-400f">
-        {/* swiper */}
-        <div className="w-full flex items-center bg-blue-600f ">
-          <Swiper
-            spaceBetween={10}
-            loop={true}
-            slidesPerView={3}
-            className="mr-20f ml-10g bg-blackf"
-            onSwiper={(swiper) => {
-              setSwiper(swiper)
-               }}
-            breakpoints={{
-              640: {
-                slidesPerView: 1,
-              },
-              768: {
-                slidesPerView: 2,
-              },
-
-              1024: {
-                slidesPerView: 4,
-              },
-            }}
-          >
-            {cardsData?.map((card, index) => (
-              <SwiperSlide
-                key={index}
-                className="sm: mr-10 max-w-[300px]f bg-red-50f0 max-w-[200px]y "
-              >
-                <Card
-                  name={card.name}
-                  description={card.description}
-                  profile={card.profile}
-                  role={card.role}
-                  company={card.company}
-                  companyLogo={card.companyLogo}
-                />
-              </SwiperSlide>
-            ))}
-          </Swiper>
-        </div>
-        {/* nav buttons */}
-        <div className="flex h-16 justify-center gap-20 ">
-          <button
-            onClick={() => swiper.slidePrev()}
-            type="button"
-            className="border border-white min-w-[50px] min-h-[50px] size-[50px] flex justify-center items-center rounded-full hover:opacity-90 duration-300"
-          >
-            <Image src={leftArrow} className={`w-12`} alt="left arrow" />
-          </button>
-          <button
-            onClick={() => swiper.slideNext()}
-            type="button"
-            className="border border-white min-w-[50px] min-h-[50px] size-[50px] flex justify-center items-center rounded-full hover:opacity-90 duration-300"
-          >
-            <Image src={rightArrow} className={`w-12`} alt="right arrow" />
-          </button>
-        </div>
+    <div className="flex flex-col gap-14">
+      {/* swiper */}
+      <div className=" ">
+        <Swiper
+          spaceBetween={10}
+          loop={true}
+          slidesPerView={3}
+          className=" "
+          onSwiper={(swiper) => {
+            setSwiper(swiper);
+          }}
+          breakpoints={{
+            0: {
+              slidesPerView: 1, 
+            },
+            640: {
+              slidesPerView: 1, 
+              spaceBetween: 10, 
+            },
+            768: {
+              slidesPerView: 2,
+              spaceBetween: 20,
+            },
+            1024: {
+              slidesPerView: 3, 
+              spaceBetween: 30,
+            },
+            1280: {
+              slidesPerView: 4,
+              spaceBetween: 30,
+            },
+          }}
+        >
+          {cardsData?.map((card, index) => (
+            <SwiperSlide
+              key={index}
+              className="mr-10 w-[200px]  "
+            >
+              <Card
+                name={card.name}
+                description={card.description}
+                profile={card.profile}
+                role={card.role}
+                company={card.company}
+                companyLogo={card.companyLogo}
+              />
+            </SwiperSlide>
+          ))}
+        </Swiper>
+      </div>
+      {/* nav buttons */}
+      <div className="flex h-16 justify-center gap-20 ">
+        <button
+          onClick={() => swiper.slidePrev()}
+          type="button"
+          className="border border-white min-w-[50px] min-h-[50px] size-[50px] flex justify-center items-center rounded-full hover:opacity-90 duration-300"
+        >
+          <Image src={leftArrow} className={`w-6`} alt="left arrow" />
+        </button>
+        <button
+          onClick={() => swiper.slideNext()}
+          type="button"
+          className="border border-white min-w-[50px] min-h-[50px] size-[50px] flex justify-center items-center rounded-full hover:opacity-90 duration-300"
+        >
+          <Image src={rightArrow} className={`w-6`} alt="right arrow" />
+        </button>
+      </div>
     </div>
   );
 };

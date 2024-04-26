@@ -2,7 +2,7 @@ import Image from "next/image";
 
 const Card = ({ name, description, profile, role, company, companyLogo  }) => {
   return (
-    <div className=" mx-auto w-[450px] rounded-[30px] w-fulle h-full bg-white flex flex-col p-7 gap-y-1 text-center  ">
+    <div className=" mx-auto max-w-[450px] rounded-[30px] w-fullg h-full bg-white flex flex-col p-7 gap-y-1 text-center  ">
       <div className="bg-neutral-300 rounded-full mx-auto flex h-16 w-16 mb-2 items-center justify-center ">
         {/* <Image
           src={profile}
@@ -16,7 +16,7 @@ const Card = ({ name, description, profile, role, company, companyLogo  }) => {
       </p>
       <h1 className="text-xs mb-3 font-600 text-black">
         {name},{" "}
-        <span className="text-xs text-black/50">
+        <span className="text-xs font-300 text-black">
           {role}, {company}
         </span>
       </h1>

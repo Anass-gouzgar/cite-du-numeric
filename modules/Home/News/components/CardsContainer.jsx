@@ -19,7 +19,7 @@ const CardsContainer = () => {
     },
   ];
   return (
-    <div className="sm:flex sm:flex-row flex flex-col sm:space-x-10 justify-center max-w-[1200px] p-4">
+    <div className="flex flex-col justify-center max-w-[1200px] lg:flex lg:flex-row lg:space-x-10 lg:p-4 ">
       {cardsData?.map((card, index) => (
            <Card key={index} title={card.title} description={card.Description} bgImage={card.bgImage} />
        

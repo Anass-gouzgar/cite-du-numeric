@@ -30,7 +30,7 @@ const menu = [
 
 const Sec_row = () => {
   return (
-    <div className="flex space-x-56 px-28 py-5  ">
+    <div className="flex md:space-x-56 gap-x-4 px-2 md:px-28 py-5  ">
       <div className="flex flex-col items-center gap-y-2 ">
         <Image src={Logo} alt="logo" width={130} height={100} />
         <div className="flex gap-x-3 ">
@@ -55,7 +55,7 @@ const Sec_row = () => {
             <li key={key}>
               <Link
                 href={item?.navigateTo}
-                className="w-fit text-sm font-thin font-poppins relative before:content-[''] before:absolute before:-bottom-1 before:w-0 before:h-[1.5px] before:bg-white before:rounded-md hover:before:w-[60%] before:duration-300"
+                className="w-fit text-xs font-thin text-nowrap font-poppins relative before:content-[''] before:absolute before:-bottom-1 before:w-0 before:h-[1.5px] before:bg-white before:rounded-md hover:before:w-[60%] before:duration-300"
               >
                 {item?.label}
               </Link>
@@ -64,8 +64,8 @@ const Sec_row = () => {
         </ul>
       </div>
 
-      <div className="flex flex-col justify-centerg items-start mb-2 ">
-        <p className="text-white font-thin mt-3">Contact</p>
+      <div className="flex flex-col items-start mb-2 ">
+        <p className="text-white font-bold">Contact</p>
       </div>
     </div>
   );

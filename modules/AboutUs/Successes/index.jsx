@@ -1,6 +1,6 @@
 import Description from "./components/Description";
 import Header from "./components/Header";
-import Slide from "./components/Slide";
+import Slider from "@/modules/Global/Slider";
 
 const Successes = function () {
   return (
@@ -8,7 +8,7 @@ const Successes = function () {
       <Header header="Nos réussites" />
       <Description description="Découvrez les histoires de réussite inspirantes des startups que nous avons accompagnées." />
       <div className=" ">
-        <Slide />
+        <Slider />
       </div>
     </div>
   );

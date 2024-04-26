@@ -2,7 +2,7 @@ import Button from "./Button";
 
 const Card = ({ title, description, bgImage }) => {
   return (
-    <div className="group relative flex flex-col gap-y-2 z-50 rounded-4xl justify-center items-center mt-8 w-[430px] h-[400px] p-6">
+    <div className="group relative flex flex-col gap-y-2 z-50 rounded-4xl justify-center items-center mt-8 max-w-[500px] w-[370px] md:w-[430px] h-[400px] p-6">
       <div
         className="absolute inset-0 bg-cover bg-center rounded-3xl transition-opacity opacity-40 duration-300 group-hover:opacity-100"
         style={{

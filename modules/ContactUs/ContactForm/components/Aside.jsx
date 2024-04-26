@@ -6,7 +6,7 @@ import { TiLocation } from "react-icons/ti";
 
 const Aside = () => {
   return (
-    <div className="flex flex-col gap-10 h-full bg-white px-10 py-10 rounded-br-md rounded-tr-[23%]">
+    <div className="flex flex-col hiddeny w-full md:gap-10 h-full bg-white px-10 py-10 md:rounded-br-md md:rounded-tr-[108px] rounded-b-md">
       <h1 className="text-xl">Coordonées</h1>
       {/* contact info */}
       <div className="flex flex-col gap-8 mt-7">
