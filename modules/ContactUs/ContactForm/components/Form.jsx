@@ -1,6 +1,6 @@
 const Form = () => {
   return (
-    <main className="flex justify-center items-centert py-7 px-8 sm:px-12 lg:col-span-7 lg:px-6 h-full xl:col-span-6 rounded-tl-md md:rounded-bl-md bg-Twilight-Azure">
+    <main className="flex justify-center items-centert w-full py-7 px-8 sm:px-12 lg:col-span-7 lg:px-6 h-full xl:col-span-6 rounded-t-md md:rounded-b-md  bg-Twilight-Azure">
       <div className="max-w-xl lg:max-w-xl">
         <form action="#" className="grid grid-cols-6 gap-6 mb-[-10]">
           <div className="col-span-6 sm:col-span-3 ">
@@ -70,16 +70,16 @@ const Form = () => {
             />
           </div>
           {/* checkbox */}
-          <div className="col-span-6 mb-5">
-            <label className="flex gap-3 bg-Twilight-Azure">
+          <div className="col-span-6 mb-5 ">
+            <label className="flex gap-2">
               <input
                 type="checkbox"
                 id="réglementation"
                 name="réglementation"
-                className="peer relative size-5 appearance-none w-8 h-3 md:w-6 md:h-3 border border-white checked:bg-white"
+                className="peer relative size-5 mt-1 appearance-none w-5 h-3 md:w-4 max-lg:w-7 sm:w-4 sm:h-3 mx-auto border border-white checked:bg-white"
               />
               <svg
-                className="absolute w-3 h-3 hidden peer-checked:block pointer-events-none "
+                className="absolute w-3 h-3 mt-1 mx-auto hidden peer-checked:block pointer-events-none "
                 xmlns="http://www.w3.org/2000/svg"
                 viewBox="0 0 24 24"
                 fill="none"

@@ -30,7 +30,7 @@ const menu = [
 
 const Sec_row = () => {
   return (
-    <div className="flex md:space-x-56 gap-x-4 px-2 md:px-28 py-5  ">
+    <div className="flex md:space-x-56 gap-x-4 px-2 lg:px-28 py-5  ">
       <div className="flex flex-col items-center gap-y-2 ">
         <Image src={Logo} alt="logo" width={130} height={100} />
         <div className="flex gap-x-3 ">
