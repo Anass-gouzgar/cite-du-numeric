@@ -6,7 +6,7 @@ import Description from "./Description";
 import Button from "./Button";
 
 // images
-import business_img from "@/public/images/business.png";
+import business_img from "@/public/images/business.webp";
 
 export default function About() {
   return (
@@ -27,7 +27,7 @@ export default function About() {
           className="w-full h-full object-cover rounded-t-xl rounded-br-xl rounded-bl-[40%]"
           width={900}
           height={900}
-          alt="About Pic"
+          alt="Immeuble de bureaux vu d’en bas"
         />
       </div>
     </div>

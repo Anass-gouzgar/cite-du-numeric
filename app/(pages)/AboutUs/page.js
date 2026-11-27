@@ -1,24 +1,12 @@
-import dynamic from "next/dynamic";
+import Banner from "@/modules/AboutUs/Banner";
+import Mission from "@/modules/AboutUs/Mission";
+import History from "@/modules/AboutUs/History";
+import Team from "@/modules/AboutUs/Team";
+import Values from "@/modules/AboutUs/Values";
+import Successes from "@/modules/AboutUs/Successes";
+import { site } from "@/content/site";
 
-// Modules
-const Banner = dynamic(() => import("@/modules/AboutUs/Banner"), {
-    loading: () => <div></div>,
-  }),
-  Mission = dynamic(() => import("@/modules/AboutUs/Mission"), {
-    loading: () => <div></div>,
-  }),
-  History = dynamic(() => import("@/modules/AboutUs/History"), {
-    loading: () => <div></div>,
-  }),
-  Team = dynamic(() => import("@/modules/AboutUs/Team"), {
-    loading: () => <div></div>,
-  }),
-  Values = dynamic(() => import("@/modules/AboutUs/Values"), {
-    loading: () => <div></div>,
-  }),
-  Successes = dynamic(() => import("@/modules/AboutUs/Successes"), {
-    loading: () => <div></div>,
-  });
+export const metadata = { title: "Qui sommes-nous ?" };
 
 export default function AboutUs() {
   return (
@@ -26,9 +14,9 @@ export default function AboutUs() {
       <Banner />
       <Mission />
       <History />
-      <Team />
+      {site.team.length > 0 && <Team />}
       <Values />
-      <Successes /> 
+      {site.testimonials.length > 0 && <Successes />}
     </main>
   );
 }

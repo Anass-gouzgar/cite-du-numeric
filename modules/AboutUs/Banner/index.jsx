@@ -10,7 +10,7 @@ const Banner = () => {
         <Header header="Qui sommes-nous ?" />
         <Description
           description={[
-            "Bienvenue à la Cité du Numérique : Votre Partenaire pour l'Innovation.",
+            "Bienvenue à la Cité du Numérique, votre partenaire pour l'innovation.",
             "Où les idées deviennent réalité.",
           ]}
         />

@@ -12,7 +12,7 @@ const Card = ({img, title, description}) => {
         height={900}
         alt="Equipe Member"
       />
-      <h1 className='text-white'>{title}</h1>
+      <h3 className='text-white'>{title}</h3>
       <p className='text-white/80 text-center max-w-56'>{description}</p>
     </div>
   );

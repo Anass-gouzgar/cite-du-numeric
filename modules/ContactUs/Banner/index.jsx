@@ -8,7 +8,7 @@ const Banner = () => {
         <Header header="Contactez-nous" />
         <Description
           description={[
-            "Cité du Numérique : Là où les Idées Prennent Vie.",
+            "Cité du Numérique : là où les idées prennent vie.",
             "Votre partenaire pour l'innovation et le succès entrepreneurial.",
           ]}
         />

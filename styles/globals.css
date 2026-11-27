@@ -12,7 +12,7 @@
 
 /* footer section bg img */
 .footerBg {
-  background-image: url("../public/images/footerbg.png");
+  background-image: url("../public/images/footerbg.webp");
   background-size: cover;
   position: relative;
   background-repeat: no-repeat;

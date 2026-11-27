@@ -1,33 +1,29 @@
 import Image from "next/image";
 
-const Card = ({ name, description, profile, role, company, companyLogo  }) => {
-  return (
-    <div className=" mx-auto max-w-[450px] rounded-[30px] w-fullg h-full bg-white flex flex-col p-7 gap-y-1 text-center  ">
-      <div className="bg-neutral-300 rounded-full mx-auto flex h-16 w-16 mb-2 items-center justify-center ">
-        {/* <Image
-          src={profile}
-          alt="Profile"
-          className="object-cover rounded-full "
-        /> */}
-      </div>
+const initials = (name) =>
+  name
+    .split(/\s+/)
+    .filter(Boolean)
+    .slice(0, 2)
+    .map((word) => word[0].toUpperCase())
+    .join("");
 
-      <p className="text-xs px-4t font-600 text-center text-black">
-        {description}
-      </p>
-      <h1 className="text-xs mb-3 font-600 text-black">
-        {name},{" "}
-        <span className="text-xs font-300 text-black">
-          {role}, {company}
-        </span>
-      </h1>
-      <div className="flefx justify-ceenter mx-auto w-10 h-6 ">
-        <Image
-          src={companyLogo}
-          alt="company logo"
-          className=" object-cover w-full h-full"
-        />
+const Card = ({ name, quote, photo, role, company }) => {
+  return (
+    <figure className="mx-auto max-w-[450px] rounded-[30px] h-full bg-white flex flex-col p-7 gap-y-3 text-center">
+      <div className="bg-neutral-200 rounded-full mx-auto flex size-16 items-center justify-center overflow-hidden text-Midnight-Slate font-semibold">
+        {photo ? (
+          <Image src={photo} alt={name} width={64} height={64} className="object-cover size-full" />
+        ) : (
+          <span aria-hidden>{initials(name)}</span>
+        )}
       </div>
-    </div>
+      <blockquote className="text-sm text-black">« {quote} »</blockquote>
+      <figcaption className="text-xs font-600 text-black">
+        {name}
+        {(role || company) && <span className="font-300">, {[role, company].filter(Boolean).join(", ")}</span>}
+      </figcaption>
+    </figure>
   );
 };
 

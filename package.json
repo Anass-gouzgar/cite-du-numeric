@@ -1,23 +1,31 @@
 {
   "name": "cite-du-numerique",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
+  "description": "Site de la Cité du Numérique, incubateur pour entrepreneurs.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "eslint --max-warnings 0"
   },
   "dependencies": {
-    "next": "14.2.1",
-    "react": "^18",
-    "react-dom": "^18",
-    "react-fast-marquee": "^1.6.4",
-    "react-icons": "^5.1.0",
-    "swiper": "^11.1.1"
+    "next": "15.5.29",
+    "react": "19.1.10",
+    "react-dom": "19.1.10",
+    "react-fast-marquee": "^1.6.5",
+    "react-icons": "^5.7.0",
+    "swiper": "^14.5.0"
   },
   "devDependencies": {
-    "postcss": "^8",
-    "tailwindcss": "^3.4.1"
+    "@eslint/eslintrc": "^3.3.7",
+    "autoprefixer": "^10.7.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "15.5.29",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^3.4.19"
+  },
+  "overrides": {
+    "postcss": "^8.5.34"
   }
 }

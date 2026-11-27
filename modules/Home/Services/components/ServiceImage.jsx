@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import React from 'react'
-import service from '@/public/images/Service.png'
+import service from '@/public/images/Service.webp'
 
 
 

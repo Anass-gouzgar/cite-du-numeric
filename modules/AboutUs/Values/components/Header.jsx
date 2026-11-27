@@ -1,7 +1,7 @@
 
 const Header = ({title}) => {
   return (
-    <div className='text-white text-3xl font-light'>{title}</div>
+    <h2 className='text-white text-3xl font-light'>{title}</h2>
   )
 }
 

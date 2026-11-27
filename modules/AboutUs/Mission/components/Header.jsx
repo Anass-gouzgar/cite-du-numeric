@@ -2,7 +2,7 @@ import React from 'react'
 
 const Header = ({header}) => {
   return (
-    <div className='text-white text-3xl font-light'>{header}</div>
+    <h2 className='text-white text-3xl font-light'>{header}</h2>
   )
 }
 

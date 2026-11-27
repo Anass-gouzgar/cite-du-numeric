@@ -53,7 +53,7 @@ export default function Video() {
     <div className="relative w-[55%] h-[670px] md:flex md:justify-center md:items-center hidden overflow-hidden rounded-t-xl rounded-br-xl rounded-bl-[40%] -mr-5 -mt-8 p-24">
       <Image
         src={thumbnail}
-        alt="thumbnail"
+        alt=""
         className="absolute w-full h-full object-cover opacity-65"
       />
 
@@ -62,7 +62,7 @@ export default function Video() {
         onClick={() => setModalOpen(true)}
         className="relative flex justify-center cursor-pointer items-center focus:outline-none focus-visible:ring focus-visible:ring-indigo-300 rounded-3xl group"
         aria-controls="modal"
-        aria-label="Watch the video"
+        aria-label="Regarder la vidéo de présentation"
       >
         <svg
           className="pointer-events-none group-hover:scale-110 transition-transform duration-300 ease-in-out"
@@ -88,9 +88,9 @@ export default function Video() {
           onBlur={() => setModalOpen(false)}
           className="w-full max-w-[770px] rounded-[20px] overflow-hidden "
         >
-          <video ref={videoRef} className="w-full h-auto" loop controls>
-            <source src="/La_Cité_numérique_vous.mp4" type="video/mp4" />
-            Your browser does not support the video tag.
+          <video ref={videoRef} className="w-full h-auto" loop controls preload="none" poster="/images/thumbnail.webp">
+            <source src="/presentation.mp4" type="video/mp4" />
+            Votre navigateur ne peut pas lire cette vidéo.
           </video>
         </div>
       </div>

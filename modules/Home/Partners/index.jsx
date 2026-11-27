@@ -1,25 +1,24 @@
 "use client";
 import Image from "next/image";
-
-// Marquee
 import Marquee from "react-fast-marquee";
-
-// Logos
-import Logo from "@/public/images/Logo/logo.svg";
+import { site } from "@/content/site";
 
 export default function Partners() {
   return (
-    <div className="w-full py-24 ">
-      <Marquee speed={40}>
-        {[Logo, Logo, Logo, Logo, Logo, Logo]?.map((item, key) => (
+    <section id="partenaires" aria-label="Entreprises partenaires" className="w-full py-16 scroll-mt-28">
+      <Marquee speed={40} pauseOnHover>
+        {site.partners.map((partner) => (
           <Image
-            key={key}
-            src={item}
-            className="mr-44 max-h-[100px] max-w-[200px] grayscale opacity-20 hover:grayscale-0 hover:opacity-100 duration-300 object-cover"
-            alt="Logo"
+            key={partner.name}
+            src={partner.logo}
+            width={200}
+            height={100}
+            className="mr-24 h-10 w-auto opacity-60 hover:opacity-100 duration-300"
+            alt={partner.name}
+            unoptimized
           />
         ))}
       </Marquee>
-    </div>
+    </section>
   );
 }
